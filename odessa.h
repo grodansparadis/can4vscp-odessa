@@ -33,10 +33,10 @@
 // EEPROM Storage
 #define VSCP_EEPROM_BOOTLOADER_FLAG			0x00	// Reserved for bootloader	 
 
-#define VSCP_EEPROM_NICKNAME				0x01	// Persistant nickname id storage
-#define VSCP_EEPROM_SEGMENT_CRC				0x02	// Persistant segment crc storage
-#define VSCP_EEPROM_CONTROL1                0x03	// Persistant control byte
-#define VSCP_EEPROM_CONTROL2                0x04	// Persistant control byte
+#define VSCP_EEPROM_NICKNAME				0x01	// Persistent nickname id storage
+#define VSCP_EEPROM_SEGMENT_CRC				0x02	// Persistent segment crc storage
+#define VSCP_EEPROM_CONTROL1                0x03	// Persistent control byte
+#define VSCP_EEPROM_CONTROL2                0x04	// Persistent control byte
 
 #define VSCP_EEPROM_REG_USERID				0x05
 #define VSCP_EEPROM_REG_USERID1				0x06
@@ -126,9 +126,9 @@
 // * * *  Registers - Page=1  * * *
 
 // Decision Matrix
-#define REG_DESCION_MATRIX          0   // Start of matrix, page 1
-#define DESCION_MATRIX_ROWS         8   // Rows in DM
-#define DESCION_MATRIX_PAGE         1
+#define REG_DECISION_MATRIX          0   // Start of matrix, page 1
+#define DECISION_MATRIX_ROWS         8   // Rows in DM
+#define DECISION_MATRIX_PAGE         1
 
 // --------------------------------------------------------------------------------
 

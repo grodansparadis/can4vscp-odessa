@@ -7,6 +7,8 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Fixed firmware bugs: decision matrix subzone flag compared with the zone, class mask bit 8, SET/CLR read the pin subzone before checking the pin, SETALL/CLRALL wrote all ports, page 1 register 64 accepted, zone checks on short events, restore defaults left the outputs on, register pages used reported as 1, CAN send timeout never expired (8-bit timer), decision-matrix CAN filter read from the wrong EEPROM and built wrongly.
+- Corrected spelling in documentation, MDF and comments, the CAN4VSCP bus name and mailto links.
 - Updated license to CERN (8cc1d2b)
 - Cleaned up (01f1985)
 - Formatting (02b2584)
