@@ -26,8 +26,7 @@
 #include "vscp-projdefs.h"
 
 #include <xc.h>
-#include <timers.h>
-#include <delays.h>
+#include "xc8-compat.h"     // Replaces plib (timers, ADC, EEPROM)
 #include <inttypes.h>
 #include <ECAN.h>
 #include <vscp-firmware.h>
@@ -99,7 +98,9 @@ uint8_t hours;      // Counter for hours
 //      	- Services GP3 Pin Change
 //////////////////////////////////////////////////////////////////////////////
 
-void interrupt low_priority  interrupt_at_low_vector( void )
+// Interrupt priorities are not enabled (IPEN = 0), so every interrupt goes
+// to the high priority vector (0x08, 0x808 behind the bootloader).
+void __interrupt(high_priority) interrupt_at_low_vector( void )
 {
     // Clock
     if ( INTCONbits.TMR0IF ) { // If a Timer0 Interrupt, Then...
