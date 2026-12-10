@@ -1,6 +1,6 @@
 # Decision Matrix
 
-The full functionality of the decision matrix is explained [in the specification](http://www.vscp.org/docs/vscpspec/doku.php?id=decision_matrix).
+The full functionality of the decision matrix is explained [in the specification](https://grodansparadis.github.io/vscp-doc-spec/#/./vscp_decision_matrix).
 
 The demo firmware installed on Odessa have a decision matrix consisting of eight entries. This matrix can be used to control the outputs. Possible actions are listed in the table below.
 
@@ -16,7 +16,7 @@ If parameter bit 7 is set the five lowest bits specifies the pin number and this
 
 ## Example
 
-You want to activate output on pin 3 when a [CLASS1.CONTROL, TurnOn, Type=5 event](http://www.vscp.org/docs/vscpspec/doku.php?id=class1.control#type_5_0x05_turnon) is received.
+You want to activate output on pin 3 when a [CLASS1.CONTROL, TurnOn, Type=5 event](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) is received.
 
 A matrix row consist of
 
@@ -57,15 +57,15 @@ If you double click a decision matrix row a dialog comes up which help you to se
 
 ![](media/odessa_dm_row_edit.png ':size=400')
 
-Now if [CLASS1.CONTROL, TurnOn, Type=5 event](http://www.vscp.org/docs/vscpspec/doku.php?id=class1.control#type_5_0x05_turnon) appears on the bus that have data=x,x,3 pin3 will be activated
+Now if [CLASS1.CONTROL, TurnOn, Type=5 event](https://grodansparadis.github.io/vscp-doc-spec/#/./class1.control?id=type5) appears on the bus that have data=x,x,3 pin3 will be activated
 
 The row will look like this in the decision matrix
 
 ![](media/odessa_dm_row.png ':size=600')
 
-You can load a register file [here](http://www.grodansparadis.com/odessa/downloads/odessa_dm_demo1.reg) that can be loaded in VSCP works with decision matrix entries to turn on/off pin3 from TurnOn/TurnOff events.
+You can load a register file [here](downloads/odessa_dm_demo1.reg ':ignore') that can be loaded in VSCP works with decision matrix entries to turn on/off pin3 from TurnOn/TurnOff events.
 
-You can also download a transmission set for VSCP Works [here](http://www.grodansparadis.com/odessa/downloads/odessa_on_off3.txd) that can be loaded.
+You can also download a transmission set for VSCP Works [here](downloads/odessa_on_off3.txd ':ignore') that can be loaded.
 
 This is how it looks in the session window.
 

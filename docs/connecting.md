@@ -25,7 +25,7 @@ blue/white cables at both end of your bus.
 
 On the board there is a jumper for an on-board terminator.
 
-![](./images/prototype2_terminator.png)
+![](./media/prototype2_terminator.png)
 
 **Why is terminators required?**
 

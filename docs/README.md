@@ -5,7 +5,7 @@ Copyright © 2000-2015 [Grodans Paradis AB](http://www.grodansparadis.com), <[in
 
 ![Odessa](media/odessa12.png ':size=600')
 
-This documentation is for the [Odessa module](http://www.grodansparadis.com/odessa/odessa.html). The module is available for international purchase from the [FrogShop](http://www.frogshop.se).
+This documentation is for the [Odessa module](https://github.com/grodansparadis/can4vscp-odessa).
 
 - [Introduction](introduction.md)
 - [Getting Started](getting_started.md)
