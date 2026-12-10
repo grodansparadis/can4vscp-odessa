@@ -9,9 +9,7 @@ AB](http://www.grodansparadis.com),
 ![Odessa](/Odessa6.png)
 
 This documentation is for the [Odessa
-module](https://github.com/grodansparadis/can4vscp-odessa). The module is
-available for international purchase from the
-[FrogShop](http://www.frogshop.se).
+module](https://github.com/grodansparadis/can4vscp-odessa).
 
   - [Introduction](Introduction)
   - [Getting Started](Getting%20Started)

@@ -1,6 +1,6 @@
 # Updating the firmware
 
-New firmware is released from time to time for all our modules. We expect this to be true also for the Odessa module as it is an active project. The process of updating the firmware of the module is a simple one. Just follow the steps outlined in the [VSCP Works documentation](http://www.vscp.org/docs/vscpworks/doku.php?id=start).
+New firmware is released from time to time for all our modules. We expect this to be true also for the Odessa module as it is an active project. The process of updating the firmware of the module is a simple one. Just follow the steps outlined in the [VSCP Works documentation](https://grodansparadis.github.io/vscp-works-qt/).
 
 ## The bootloader application
 
@@ -12,7 +12,7 @@ After install you can find the executable under the Microchip folder in the star
 
 ## Where is the firmware?
 
-As with all our modules you can find the firmware for the Frankfurt RS-232 on [the product page](http://www.grodansparadis.com/frankfurt/rs232/frankfurt-rs232.html) under the firmware tab. If in doubt which version to download use the latest.
+As with all our modules you can find the firmware for the Frankfurt RS-232 on [the release page](https://github.com/grodansparadis/can4vscp-frankfurt-rs232/releases). If in doubt which version to download use the latest.
 
 ## Where is the source for the firmware?
 
