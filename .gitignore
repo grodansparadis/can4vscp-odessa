@@ -160,3 +160,6 @@ odessa_expansion.X/dist/
 /eagle/*.b#1
 /eagle/*.s#1
 >>>>>>> 10bd121a24f0ddd0e0986c7526cb9d7ef76f7951
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/can4vscp-odessa.pdf

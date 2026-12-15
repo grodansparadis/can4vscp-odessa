@@ -16,3 +16,5 @@
   - [Download drivers for Frankfurt RS-232](download_page.md)
   - [Globally Unique Identifiers](globally_unique_identifiers.md)
   - [Installing the module](installing_the_module.md)
+- [Whole manual (print)](print.md)
+- [Manual as PDF](https://github.com/grodansparadis/can4vscp-odessa/releases/download/docs-latest/can4vscp-odessa.pdf)
